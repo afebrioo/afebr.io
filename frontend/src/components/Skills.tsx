@@ -47,7 +47,6 @@ export default function Skills() {
           </motion.h2>
         </div>
 
-
         <div className={styles.grid}>
           {skills.map((skill, i) => (
             <motion.div key={skill.id} className={styles.card} id={`skill-${skill.id}`} {...inView(i * 0.03)}>

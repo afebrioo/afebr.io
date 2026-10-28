@@ -13,6 +13,7 @@ import Intro from "@/components/Intro";
 import ScrollFX from "@/components/motion/ScrollFX";
 import TapeBand from "@/components/motion/TapeBand";
 import QuoteSection from "@/components/QuoteSection";
+import MLLabSection from "@/components/neural/MLLabSection";
 
 export default function Home() {
   return (
@@ -30,6 +31,7 @@ export default function Home() {
       <QuoteSection />
       <Projects />
       <Skills />
+      <MLLabSection />
       <Experience />
       <TapeBand
         tone="dark"
