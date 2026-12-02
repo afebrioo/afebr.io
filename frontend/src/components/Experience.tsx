@@ -10,6 +10,17 @@ const BASE_PATH = "/afebr.io";
 const experiences = [
   {
     num: "01",
+    role: "Junior AI Engineer Intern",
+    company: "BPJS Ketenagakerjaan",
+    period: "Sep 2026 – Present",
+    type: "Internship",
+    desc: "Deployed Vision-Language Models (Qwen-VL on vLLM / A100 & L4 GPUs) with hybrid vector-fuzzy matching across 1,900+ hospital tariffs to automate JKK medical claim audits. Built biometric facial recognition and passive liveness anti-spoofing pipelines to verify participant identity against e-KTP records.",
+    image: null,
+    hasImage: false,
+    total: "05",
+  },
+  {
+    num: "02",
     role: "Data Scientist Intern",
     company: "Kementerian Perdagangan RI",
     period: "Jun – Aug 2025",
@@ -17,10 +28,10 @@ const experiences = [
     desc: "Built commodity price forecasting models using XGBoost, Random Forest, Prophet, and LSTM. Delivered analytical dashboard for government stakeholders.",
     image: `${BASE_PATH}/images/afebrio-kemendag2.jpg`,
     hasImage: true,
-    total: "04",
+    total: "05",
   },
   {
-    num: "02",
+    num: "03",
     role: "Chairman",
     company: "HMTK, Telkom University",
     period: "Oct 2025 – Jan 2026",
@@ -28,10 +39,10 @@ const experiences = [
     desc: "Led student engineering organization (HMTK) with hundreds of members. Oversaw strategic planning, events, and inter-departmental coordination.",
     image: `${BASE_PATH}/images/afebrio-kabinet.jpg`,
     hasImage: true,
-    total: "04",
+    total: "05",
   },
   {
-    num: "03",
+    num: "04",
     role: "Lab Assistant & Vice Coordinator",
     company: "SEA Laboratory, Telkom University",
     period: "Jun 2024 – Jun 2025",
@@ -39,10 +50,10 @@ const experiences = [
     desc: "Co-managed laboratory operations, mentored junior members, and contributed to research in software engineering and AI applications.",
     image: null,
     hasImage: false,
-    total: "04",
+    total: "05",
   },
   {
-    num: "04",
+    num: "05",
     role: "Lab Assistant",
     company: "i-Smile Laboratory, Telkom University",
     period: "Jun 2025 – May 2026",
@@ -50,7 +61,7 @@ const experiences = [
     desc: "Assisted in AI/ML lab sessions, guided students on practical experiments, and supervised research projects in intelligent systems.",
     image: null,
     hasImage: false,
-    total: "04",
+    total: "05",
   },
 ];
 

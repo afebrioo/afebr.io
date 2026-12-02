@@ -17,6 +17,11 @@ and leading student organizations. Open to full-time roles, research collaborati
 
 ## Experience
 
+### Junior AI Engineer Intern — BPJS Ketenagakerjaan (Sep 2026 – Present)
+Architected and deployed enterprise-grade Computer Vision and Generative AI systems to automate JKK health claim audits and strengthen participant biometric identity verification across national social security services.
+- Multimodal Document Intelligence: Built an automated medical claim verification engine using Vision-Language Models (Qwen2.5-VL / Qwen3.5) on NVIDIA A100 and 2x L4 GPUs via vLLM (BF16 precision, prefix caching); extracted multi-page scanned hospital invoices and medical resumes with zero data fabrication; implemented hybrid 384-dim SQLite vector search + RapidFuzz matching against 1,900+ official hospital tariff agreements (PKS), outputting 6-block JSON schemas and automated openpyxl Excel audit reports.
+- Biometric Identity Verification: Developed facial recognition pipelines (ArcFace / FaceNet / DeepFace) matching live selfies against e-KTP records with cosine similarity & euclidean distance thresholding, plus passive liveness detection and anti-spoofing against photo replay, printed masks, and screen attacks.
+
 ### Laboratory Assistant — i-Smile Laboratory (Jun 2025 – May 2026)
 Assisted in AI/ML lab sessions, guided students on practical experiments, supervised research projects 
 in intelligent systems. Focused on hands-on AI applications.
